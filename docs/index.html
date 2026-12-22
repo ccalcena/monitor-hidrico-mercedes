@@ -109,7 +109,7 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:
     <div class="hdr-badge">🔄 Auto-actualizado</div>
   </div>
   <div class="hdr-meta">
-    <div class="hdr-mi"><div class="label">Última actualización</div><div class="val">22 de diciembre de 2026 — 09:21 hs (hora Paraguay)</div></div>
+    <div class="hdr-mi"><div class="label">Última actualización</div><div class="val">22 de diciembre de 2026 — 13:50 hs (hora Paraguay)</div></div>
     <div class="hdr-mi"><div class="label">Fuente</div><div class="val">DMH – DINAC</div></div>
     <div class="hdr-mi"><div class="label">Asunción hoy</div><div class="val">8.68 m +18 cm ↑</div></div>
     <div class="hdr-mi"><div class="label">Nivel de alerta</div><div class="val">ROJO</div></div>
@@ -136,7 +136,7 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:
 
 
 <div class="alertas-box reveal">
-  <h4>📋 Evaluación del día — 22 de diciembre de 2026 — 09:21 hs (hora Paraguay)</h4>
+  <h4>📋 Evaluación del día — 22 de diciembre de 2026 — 13:50 hs (hora Paraguay)</h4>
   <div class='alerta-item'>🔴 <strong>Bahía Negra sigue subiendo</strong> (4.50 m, +6 cm hoy). La onda aún no se ha liberado hacia el sur.</div>
 <div class='alerta-item'>🟠 <strong>Concepción subiendo</strong> (9.50 m, +20 cm) — onda a 2–3 días de Asunción.</div>
 <div class='alerta-item'>📍 <strong>Asunción hoy: 8.68 m</strong> — ⛔ BACKWATER ACTIVO — ALERTA ROJA.</div>
@@ -148,7 +148,7 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:
   <div class="card-body">
     <div class="wv">
       <div class="wv-title">🔁 Estado actual — nivel relativo al máximo histórico de cada estación</div>
-      <div class="wb"><div class="wl">Puerto Ladario 🇧🇷</div><div class="wt"><div class="wf" style="width:36%;background:#8e1b1b;">1.53 m</div></div><div class="wv-val" style="color:#8e1b1b;">-1 cm</div></div>
+      <div class="wb"><div class="wl">Puerto Ladario 🇧🇷</div><div class="wt"><div class="wf" style="width:35%;background:#8e1b1b;">1.52 m</div></div><div class="wv-val" style="color:#8e1b1b;">-1 cm</div></div>
 <div class="wb"><div class="wl">Bahía Negra</div><div class="wt"><div class="wf" style="width:64%;background:#c62828;">4.50 m</div></div><div class="wv-val" style="color:#c62828;">+6 cm</div></div>
 <div class="wb"><div class="wl">Fuerte Olimpo</div><div class="wt"><div class="wf" style="width:70%;background:#d84315;">6.77 m</div></div><div class="wv-val" style="color:#d84315;">+1 cm</div></div>
 <div class="wb"><div class="wl">Isla Margarita</div><div class="wt"><div class="wf" style="width:95%;background:#f57f17;">7.33 m</div></div><div class="wv-val" style="color:#f57f17;">-4 cm</div></div>
@@ -166,7 +166,7 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:
   <div class="card-body">
     <table class="tbl">
       <thead><tr><th>Localidad</th><th>Nivel actual</th><th>Var. diaria</th><th>Máx. histórico</th><th>% del máx.</th><th>Estado</th></tr></thead>
-      <tbody><tr class=""><td>🇧🇷 Puerto Ladario</td><td class="mono"><strong>1.53 m</strong></td><td style="color:#888;font-weight:700">-1 cm</td><td class="mono">4.24 m</td><td>36.1%</td><td><span class="bdg b-a">ESTABLE</span></td></tr>
+      <tbody><tr class=""><td>🇧🇷 Puerto Ladario</td><td class="mono"><strong>1.52 m</strong></td><td style="color:#888;font-weight:700">-1 cm</td><td class="mono">4.24 m</td><td>35.8%</td><td><span class="bdg b-a">ESTABLE</span></td></tr>
 <tr class="hi"><td>Bahía Negra</td><td class="mono"><strong>4.50 m</strong></td><td style="color:#c62828;font-weight:700">+6 cm ↑</td><td class="mono">6.95 m</td><td>64.7%</td><td><span class="bdg b-r">SUBIENDO</span></td></tr>
 <tr class=""><td>Fuerte Olimpo</td><td class="mono"><strong>6.77 m</strong></td><td style="color:#888;font-weight:700">+1 cm</td><td class="mono">9.60 m</td><td>70.5%</td><td><span class="bdg b-a">ESTABLE</span></td></tr>
 <tr class=""><td>Isla Margarita</td><td class="mono"><strong>7.33 m</strong></td><td style="color:#0f7a5c;font-weight:700">-4 cm ↓</td><td class="mono">7.70 m</td><td>95.2%</td><td><span class="bdg b-g">BAJANDO</span></td></tr>
@@ -255,7 +255,7 @@ var baseMap = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
 baseMap.getContainer().style.filter = 'grayscale(0.92) brightness(1.08) contrast(0.9) saturate(0.6)';
 
 var stationData = [
-  { name:"Puerto Ladario", lat:-19.01, lng:-57.6, nivel:"1.53 m", tend:"-1 cm", key:true },
+  { name:"Puerto Ladario", lat:-19.01, lng:-57.6, nivel:"1.52 m", tend:"-1 cm", key:true },
   { name:"Bahía Negra", lat:-20.22, lng:-58.16, nivel:"4.50 m", tend:"+6 cm", key:false },
   { name:"Fuerte Olimpo", lat:-21.04, lng:-57.87, nivel:"6.77 m", tend:"+1 cm", key:false },
   { name:"Isla Margarita", lat:-21.95, lng:-57.94, nivel:"7.33 m", tend:"-4 cm", key:false },
